@@ -16,7 +16,7 @@ const bio=[
  ["Cloud","AWS · GCP"],
  ["Data","Airflow · Snowflake · Spark"],
  ["Lakehouse","Medallion · S3 · Glue · Athena"],
- ["AI / LLM","LangGraph · OpenAI · MCP"],
+ ["AI / LLM","LangGraph · OpenAI · MCP · Codex · Antigravity"],
  ["Skills","AWS AIDLC · Reliability validation"],
  ["Education","Computer Engineering · UNIVESP"],
  ["Mindset","Building, Learning and Evolving"],

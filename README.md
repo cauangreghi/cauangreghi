@@ -68,6 +68,9 @@
 
 **AI & Automation**
 
+![Codex](https://img.shields.io/badge/Codex-412991?style=flat&logo=openai&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat)
+
 ![OpenAI](https://img.shields.io/badge/OpenAI%20SDK-412991?style=flat&logo=openai&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-173C32?style=flat)
 
